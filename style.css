@@ -1,0 +1,149 @@
+body
+{
+    height: 100%;
+    margin: 0;
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#seccion1
+{
+    background: radial-gradient(circle, #12bc29, #142917);
+    transition: 10s;
+}
+
+#seccion2
+{
+    background: radial-gradient(circle at center, #ff6a00, #8b0000, #000000);
+    transition: 10s;
+}
+
+#seccion3
+{
+    background: linear-gradient(180deg, #020024 , #090979, #000000);
+    transition: 10s;
+}
+
+.tarjeta
+{
+    width: 20rem ;
+    height: 31rem;
+    margin: 0 auto;
+    border: 2px solid black;
+    text-align: center;
+    align-items: center;
+    border-radius:5%;
+    box-shadow: rgba(3, 102, 214, 0.3) 0px 0px 0px 3px;
+    /* use la caja numero 55 */
+    
+}
+
+#s
+{
+    background: linear-gradient(145deg, #425b32, #24cb3d);
+}
+
+#m
+{
+    background: linear-gradient(145deg, #8B0000, #ff6a00);
+}
+
+#r
+{
+    background: linear-gradient(145deg, #0a1a3f, #4da6ff);
+}
+
+.foto
+{
+    width: 140px;
+    height: 180px;
+}
+.izquierda
+{
+    text-align: left;
+    font-size: 15px;
+    padding-left: 0.5rem;
+}
+button
+{
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover
+{
+    transform: scale(1.05);
+}
+
+section
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 100%;
+    height: 100vh;
+}
+
+#lil
+{
+    align-items: center;
+    width: 20px;
+    height: 20px;
+}
+
+#b1{
+    background: linear-gradient(145deg, #2e7d32, #7ed957);
+}
+
+#b1:hover
+{
+    box-shadow: 0 0 15px #305122;
+    transition: all 0.3s ease;
+}
+
+#b2
+{
+    background:linear-gradient(45deg, #8b0000, #ff6a00);
+}
+#b2:hover
+{
+    box-shadow: 0 0 15px orange;
+    transition: all 0.3s ease;
+}
+
+#b3
+{
+    background:linear-gradient(45deg, #0a1a3f, #4da6ff);
+}
+
+#b3:hover
+{
+    box-shadow: 0 0 15px #044585;
+    transition: all 0.3s ease;
+}
+
+#seccion1:has(#s:hover)
+{
+    background: url(planta.png) center/cover no-repeat;
+}
+
+#seccion2:has(#m:hover)
+{
+    background: url(fuego.png) center/cover no-repeat;
+}
+
+#seccion3:has(#r:hover)
+{
+    background: url(agua.png) center/cover no-repeat;
+}
